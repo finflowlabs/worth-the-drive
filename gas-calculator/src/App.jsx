@@ -60,15 +60,6 @@ export default function GasCalc() {
       }}>
         <div style={{ maxWidth: 460, margin: "0 auto" }}>
 
-          {/* Header + toggle */}
-          <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: 4 }}>
-            <button onClick={() => setDark(!dark)} aria-label="Toggle dark mode" style={{
-              background: "none", border: "none", cursor: "pointer", padding: 4, fontSize: 22,
-            }}>
-              {dark ? "☀️" : "🌙"}
-            </button>
-          </div>
-
           <h1 style={{ fontSize: 32, fontWeight: 700, textAlign: "center", color: c.text, margin: "0 0 4px", letterSpacing: -0.5 }}>
             ⛽ Worth the Drive?
           </h1>
@@ -124,6 +115,17 @@ export default function GasCalc() {
               </div>
             </div>
           )}
+
+          {/* Dark mode toggle */}
+          <div style={{ textAlign: "center", marginTop: 24, marginBottom: 12 }}>
+            <button onClick={() => setDark(!dark)} style={{
+              background: "none", border: `1px solid ${c.border}`, borderRadius: 10, cursor: "pointer",
+              fontSize: 15, color: c.sub, fontFamily: "inherit", fontWeight: 500,
+              padding: "8px 20px",
+            }}>
+              {dark ? "Light" : "Dark"}
+            </button>
+          </div>
         </div>
       </div>
     </DarkCtx.Provider>
