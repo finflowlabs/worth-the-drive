@@ -1,4 +1,5 @@
 import { useState, useMemo, createContext, useContext } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const DarkCtx = createContext();
 const useDark = () => useContext(DarkCtx);
@@ -128,6 +129,7 @@ export default function GasCalc() {
           </div>
         </div>
       </div>
+      <Analytics />
     </DarkCtx.Provider>
   );
 }
